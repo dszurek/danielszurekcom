@@ -12,6 +12,7 @@ import {
   FaPhone,
 } from "react-icons/fa";
 import "./Contact.css";
+import { EMAIL, MAILTO, downloadVCard } from "../data/contact";
 
 const Contact = () => {
   const [ref, inView] = useSectionInView();
@@ -96,7 +97,7 @@ const Contact = () => {
     {
       name: "Email",
       icon: <FaEnvelope />,
-      url: "mailto:djszurek@crimson.ua.edu",
+      url: MAILTO,
       color: "#EA4335",
     },
   ];
@@ -135,15 +136,29 @@ const Contact = () => {
                   <div>
                     <h4>Email</h4>
                     <a
-                      href="mailto:djszurek@crimson.ua.edu"
+                      href={MAILTO}
                       onClick={() => ReactGA.event({
                         category: 'Contact',
                         action: 'Click',
                         label: 'Email Link',
                       })}
                     >
-                      djszurek@crimson.ua.edu
+                      {EMAIL}
                     </a>
+                    <button
+                      type="button"
+                      className="save-contact"
+                      onClick={() => {
+                        ReactGA.event({
+                          category: 'Contact',
+                          action: 'Click',
+                          label: 'Save Contact',
+                        });
+                        downloadVCard();
+                      }}
+                    >
+                      Save my contact
+                    </button>
                   </div>
                 </div>
                 <div className="detail-item">

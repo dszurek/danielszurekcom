@@ -82,11 +82,11 @@ npm run build    # production build to dist/
 ## Deployment
 
 Deployed on Netlify: build command `npm run build`, publish folder `dist`.
-The contact form uses Netlify Forms (honeypot spam protection); configure email
-notifications in the Netlify Forms dashboard.
+The contact form uses Netlify Forms (honeypot spam protection); form notifications go
+to hello@danielszurek.com (set in the Netlify Forms dashboard).
 
 ## Contact
 
-- Email: djszurek@crimson.ua.edu
+- Email: hello@danielszurek.com
 - LinkedIn: https://www.linkedin.com/in/danielszurek
 - GitHub: https://github.com/dszurek

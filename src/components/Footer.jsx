@@ -7,6 +7,7 @@ import {
 } from "react-icons/fa";
 import ReactGA from "react-ga4";
 import "./Footer.css";
+import { EMAIL, MAILTO } from "../data/contact";
 
 const sections = [
   { name: "About", href: "#about" },
@@ -59,10 +60,10 @@ const Footer = () => (
           <ul>
             <li>
               <a
-                href="mailto:djszurek@crimson.ua.edu"
+                href={MAILTO}
                 onClick={() => trackFooterClick("Email")}
               >
-                <FaEnvelope aria-hidden="true" /> djszurek@crimson.ua.edu
+                <FaEnvelope aria-hidden="true" /> {EMAIL}
               </a>
             </li>
             <li>

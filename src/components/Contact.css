@@ -301,3 +301,24 @@
     grid-template-columns: 1fr;
   }
 }
+
+/* Small text button under the email address that downloads a vCard. */
+.save-contact {
+  display: block;
+  margin-top: 0.35rem;
+  padding: 0;
+  background: none;
+  border: none;
+  color: inherit;
+  opacity: 0.75;
+  font: inherit;
+  font-size: 0.85rem;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+
+.save-contact:hover,
+.save-contact:focus-visible {
+  opacity: 1;
+}
