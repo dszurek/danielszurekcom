@@ -141,6 +141,15 @@ const About = () => {
               <ul className="intro-now">
                 <li>
                   <span className="intro-now-role">
+                    Incoming Systems Engineer · Motional
+                  </span>
+                  <span className="intro-now-detail">
+                    Joining Motional's Boston Seaport office in January 2027,
+                    after finishing my M.S. in December 2026.
+                  </span>
+                </li>
+                <li>
+                  <span className="intro-now-role">
                     Connected &amp; Automated Vehicle Lead · UA EcoCAR
                   </span>
                   <span className="intro-now-detail">
