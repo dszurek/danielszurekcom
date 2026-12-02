@@ -153,9 +153,10 @@ const About = () => {
                     Connected &amp; Automated Vehicle Lead · UA EcoCAR
                   </span>
                   <span className="intro-now-detail">
-                    Leading the full self-driving stack on a pre-production
-                    Cadillac LYRIQ, with control and sensor-fusion algorithms
-                    designed and tuned in MATLAB/Simulink.
+                    Leading an SAE Level 4 automated driving system on a
+                    Chevrolet Blazer EV for the EcoCAR Innovation Challenge,
+                    after a final EV Challenge year on a pre-production
+                    Cadillac LYRIQ.
                   </span>
                 </li>
                 <li>

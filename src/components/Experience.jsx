@@ -14,6 +14,18 @@ const Experience = () => {
 
   const experiences = [
     {
+      id: "motional",
+      company: "Motional",
+      position: "Systems Engineer",
+      location: "Boston, MA (Seaport)",
+      period: "Starting January 2027",
+      summary:
+        "Joining Motional's Boston Seaport office as a Systems Engineer in January 2027, right after finishing my M.S. in Computer Science in December 2026.",
+      achievements: [],
+      technologies: [],
+      isUpcoming: true,
+    },
+    {
       id: 0,
       company: "General Motors",
       position: "ADAS Software Engineer Intern",
@@ -43,24 +55,25 @@ const Experience = () => {
     },
     {
       id: 1,
-      company: "EcoCAR EV Challenge - The University of Alabama",
+      company: "EcoCAR Innovation Challenge & EV Challenge - The University of Alabama",
       position: "Connected and Automated Vehicle (CAV) Lead",
       location: "Tuscaloosa, AL",
       period: "September 2025 - Present",
       summary:
-        "I lead a 15-student team building the full self-driving stack on a pre-production Cadillac Lyriq — Lane Centering, Cooperative Adaptive Cruise Control, V2X connectivity, and multi-sensor fusion — pairing MPC/PID longitudinal control with a Stanley lateral controller and a GNN fusion pipeline, then proving it all out through rigorous hardware- and vehicle-in-the-loop testing.",
+        "I lead UA's CAV team in the EcoCAR Innovation Challenge, owning the design, integration, testing, and calibration of an SAE Level 4 automated driving system on a Chevrolet Blazer EV. Before that, I took a 15-student team through the final year of the EcoCAR EV Challenge on a pre-production Cadillac LYRIQ, finishing 4th overall and 1st in CAV Vehicle Technical Specifications.",
       achievements: [
-        "Architected the autonomous navigation stack for a pre-production Cadillac Lyriq integrating Lane Centering, CACC, and V2X",
-        "Developed MPC/PID longitudinal control, a lateral Stanley controller, and a GNN-based sensor fusion pipeline, cutting lateral tracking error to under 30 cm in HIL testing",
-        "Validated system performance through rigorous HIL and VIL testing on safety-critical software",
-        "Led a team of 15 students in the final year of the EcoCAR EV Challenge",
-        "Year 4 finals (13 universities): 4th overall — 1st in CAV Vehicle Technical Specifications, 2nd in MathWorks Model-Based Design, 2nd in the competition CAV presentation, 2nd in Automatic Intersection Navigation, 3rd in AIN energy consumption, 2nd in Ride & Drive",
-        "Published three research papers at IEEE ITEC+EATS 2026 (robust AIN optimization, hybrid DRL-MPC eco-driving, RL vs. MPC lane centering), with the CAV final presentation headed to ASME DRIVN in September 2026",
+        "Leading design, integration, testing, and calibration of an SAE Level 4 ADAS system on a Chevrolet Blazer EV for the EcoCAR Innovation Challenge",
+        "Authored the Lane Centering Control calibration test plan, including the risk assessment and a hardware-switch safety hierarchy for on-vehicle testing",
+        "Bringing up HIL/VIL validation on dSPACE AUTERA and configuring Cohda V2X radios for RSU/BSM data exchange",
+        "EV Challenge (Cadillac LYRIQ): architected the autonomy stack integrating Lane Centering, CACC, and V2X, with MPC/PID longitudinal control, a Stanley lateral controller, and GNN sensor fusion, cutting lateral tracking error to under 30 cm in HIL",
+        "EV Challenge Year 4 finals (13 universities): 4th overall, 1st in CAV Vehicle Technical Specifications, 2nd in MathWorks Model-Based Design, 2nd in the CAV presentation, 2nd in Automatic Intersection Navigation, 3rd in AIN energy consumption, 2nd in Ride & Drive",
+        "Published three research papers at IEEE ITEC+EATS 2026 (robust AIN optimization, hybrid DRL-MPC eco-driving, RL vs. MPC lane centering) and presented the CAV program at ASME DRIVN 2026",
       ],
       technologies: [
         "MATLAB",
         "Simulink",
         "RTMaps",
+        "dSPACE AUTERA",
         "Python",
         "C++",
         "Sensor Fusion",
@@ -75,7 +88,7 @@ const Experience = () => {
         {
           title: "CAV Lead",
           period: "Sep 2025 - Present",
-          note: "Leading overall CAV system architecture, team coordination, and AI research efforts",
+          note: "Leading CAV system architecture, team coordination, and research, from the EV Challenge (Cadillac LYRIQ) into the Innovation Challenge (Chevrolet Blazer EV)",
         },
         {
           title: "Voice Assistant Project Lead",
@@ -228,6 +241,9 @@ const Experience = () => {
                       {exp.isCurrent && (
                         <span className="upcoming-tag">Current</span>
                       )}
+                      {exp.isUpcoming && (
+                        <span className="upcoming-tag">Upcoming</span>
+                      )}
                     </h3>
                     <h4 className="experience-company">{exp.company}</h4>
                   </div>
@@ -248,6 +264,7 @@ const Experience = () => {
                   <p className="experience-summary">{exp.summary}</p>
                 )}
 
+                {exp.achievements.length > 0 && (
                 <div className="experience-achievements">
                   <h5>Key Achievements:</h5>
                   <ul>
@@ -265,6 +282,7 @@ const Experience = () => {
                     ))}
                   </ul>
                 </div>
+                )}
                 {exp.progression && (
                   <div className="experience-progression">
                     <h5>Position Progression</h5>
@@ -281,6 +299,7 @@ const Experience = () => {
                   </div>
                 )}
 
+                {exp.technologies.length > 0 && (
                 <div className="experience-tech">
                   {exp.technologies.map((tech, i) => (
                     <span key={i} className="tech-badge">
@@ -288,6 +307,7 @@ const Experience = () => {
                     </span>
                   ))}
                 </div>
+                )}
               </motion.div>
             </motion.div>
           ))}

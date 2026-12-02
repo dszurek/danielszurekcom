@@ -23,7 +23,7 @@ const Education = () => {
       achievements: [
         "Accelerated Master's Program (AMP) candidate",
         "Active research on MPCs, RL, and Gaussian Processes for autonomous systems",
-        "Leading the EcoCAR CAV team through the final year of the EV Challenge",
+        "Leading the EcoCAR CAV team in the Innovation Challenge, after the final year of the EV Challenge",
       ],
       icon: (
         <img
