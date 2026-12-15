@@ -20,7 +20,7 @@ const Experience = () => {
       location: "Boston, MA (Seaport)",
       period: "Starting January 2027",
       summary:
-        "Joining Motional's Boston Seaport office as a Systems Engineer in January 2027, right after finishing my M.S. in Computer Science in December 2026.",
+        "Joining Motional's Boston Seaport office as a Systems Engineer in January 2027, right after earning my M.S. in Computer Science in December 2026.",
       achievements: [],
       technologies: [],
       isUpcoming: true,

@@ -17,12 +17,12 @@ const Education = () => {
       institution: "The University of Alabama",
       location: "Tuscaloosa, AL",
       period: "May 2025 - December 2026",
-      gpa: "3.67/4.0",
+      gpa: "3.80/4.0",
       description:
-        "Accelerated Master's Program (AMP) focused on Artificial Intelligence, Machine Learning, and Autonomous Systems. Conducting research on Model Predictive Control, reinforcement learning, and Gaussian Processes for V2X-aware autonomous navigation and vehicle efficiency optimization.",
+        "Accelerated Master's Program (AMP) focused on Artificial Intelligence, Machine Learning, and Autonomous Systems, completed in December 2026. Research on Model Predictive Control, reinforcement learning, and Gaussian Processes for V2X-aware autonomous navigation and vehicle efficiency optimization.",
       achievements: [
-        "Accelerated Master's Program (AMP) candidate",
-        "Active research on MPCs, RL, and Gaussian Processes for autonomous systems",
+        "Graduated December 2026 through the Accelerated Master's Program (AMP)",
+        "Research on MPCs, RL, and Gaussian Processes for autonomous systems, with three IEEE ITEC+EATS 2026 papers",
         "Leading the EcoCAR CAV team in the Innovation Challenge, after the final year of the EV Challenge",
       ],
       icon: (
@@ -98,7 +98,7 @@ const Education = () => {
     {
       title: "EcoCAR EV Challenge — CAV Final Presentation",
       venue: "ASME DRIVN",
-      status: "Upcoming · Sep 2026",
+      status: "Presented · Sep 2026",
       summary:
         "Capstone presentation of the team's connected and automated vehicle program on the Cadillac Lyriq.",
     },

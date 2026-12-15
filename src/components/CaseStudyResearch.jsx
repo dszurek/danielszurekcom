@@ -109,7 +109,7 @@ const CaseStudyResearch = () => (
         learning-based methods with model-based control so a vehicle is both
         adaptive and provably safe? All three were presented at IEEE ITEC+EATS
         2026 in Novi, Michigan and are published in the proceedings on IEEE
-        Xplore; the team's CAV final presentation heads to ASME DRIVN in
+        Xplore, and the team presented its CAV program at ASME DRIVN in
         September 2026.
       </p>
 

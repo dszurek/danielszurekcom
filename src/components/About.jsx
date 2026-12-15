@@ -132,8 +132,8 @@ const About = () => {
             <div className="intro-text">
               <h3>Daniel Szurek</h3>
               <p className="intro-lead">
-                I'm a Computer Science master's student at The University of Alabama,
-                set on making{" "}
+                I'm a Computer Science graduate of The University of Alabama
+                (M.S. and B.S.), set on making{" "}
                 <span className="highlight-text">ADAS and autonomous vehicles</span>{" "}
                 safe and reliable in the real world.
               </p>
@@ -145,7 +145,7 @@ const About = () => {
                   </span>
                   <span className="intro-now-detail">
                     Joining Motional's Boston Seaport office in January 2027,
-                    after finishing my M.S. in December 2026.
+                    right after earning my M.S. in December 2026.
                   </span>
                 </li>
                 <li>
