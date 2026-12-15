@@ -23,7 +23,7 @@ const Education = () => {
       achievements: [
         "Graduated December 2026 through the Accelerated Master's Program (AMP)",
         "Research on MPCs, RL, and Gaussian Processes for autonomous systems, with three IEEE ITEC+EATS 2026 papers",
-        "Leading the EcoCAR CAV team in the Innovation Challenge, after the final year of the EV Challenge",
+        "Led the EcoCAR CAV team in the Innovation Challenge, after the final year of the EV Challenge",
       ],
       icon: (
         <img

@@ -153,10 +153,10 @@ const About = () => {
                     Connected &amp; Automated Vehicle Lead · UA EcoCAR
                   </span>
                   <span className="intro-now-detail">
-                    Leading an SAE Level 4 automated driving system on a
-                    Chevrolet Blazer EV for the EcoCAR Innovation Challenge,
-                    after a final EV Challenge year on a pre-production
-                    Cadillac LYRIQ.
+                    Led an SAE Level 4 automated driving system on a Chevrolet
+                    Blazer EV for the EcoCAR Innovation Challenge through
+                    December 2026, after a final EV Challenge year on a
+                    pre-production Cadillac LYRIQ.
                   </span>
                 </li>
                 <li>

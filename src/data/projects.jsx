@@ -68,7 +68,7 @@ export const projects = [
     title: "EcoCAR CAV System - Autonomous Vehicle Platform",
     category: "automotive",
     description:
-      "Leading development of a comprehensive Simulink and RTMaps-based vehicle control system for a Cadillac Lyriq. Features include driver monitoring, lane-keep assist with Model Predictive Control, adaptive cruise control with hybrid DRL/MPC, automatic intersection navigation, V2X connectivity, and multi-sensor fusion (camera, LiDAR, radar). Currently researching Gaussian Processes for intersection navigation efficiency optimization.",
+      "Led development of a comprehensive Simulink and RTMaps-based vehicle control system for a Cadillac Lyriq. Features include driver monitoring, lane-keep assist with Model Predictive Control, adaptive cruise control with hybrid DRL/MPC, automatic intersection navigation, V2X connectivity, and multi-sensor fusion (camera, LiDAR, radar). Included research on Gaussian Processes for intersection navigation efficiency optimization.",
     technologies: [
       "MATLAB",
       "Simulink",

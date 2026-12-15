@@ -58,13 +58,13 @@ const Experience = () => {
       company: "EcoCAR Innovation Challenge & EV Challenge - The University of Alabama",
       position: "Connected and Automated Vehicle (CAV) Lead",
       location: "Tuscaloosa, AL",
-      period: "September 2025 - Present",
+      period: "September 2025 - December 2026",
       summary:
-        "I lead UA's CAV team in the EcoCAR Innovation Challenge, owning the design, integration, testing, and calibration of an SAE Level 4 automated driving system on a Chevrolet Blazer EV. Before that, I took a 15-student team through the final year of the EcoCAR EV Challenge on a pre-production Cadillac LYRIQ, finishing 4th overall and 1st in CAV Vehicle Technical Specifications.",
+        "Through December 2026, I led UA's CAV team in the EcoCAR Innovation Challenge, owning the design, integration, testing, and calibration of an SAE Level 4 automated driving system on a Chevrolet Blazer EV. Before that, I took a 15-student team through the final year of the EcoCAR EV Challenge on a pre-production Cadillac LYRIQ, finishing 4th overall and 1st in CAV Vehicle Technical Specifications.",
       achievements: [
-        "Leading design, integration, testing, and calibration of an SAE Level 4 ADAS system on a Chevrolet Blazer EV for the EcoCAR Innovation Challenge",
+        "Led design, integration, testing, and calibration of an SAE Level 4 ADAS system on a Chevrolet Blazer EV for the EcoCAR Innovation Challenge",
         "Authored the Lane Centering Control calibration test plan, including the risk assessment and a hardware-switch safety hierarchy for on-vehicle testing",
-        "Bringing up HIL/VIL validation on dSPACE AUTERA and configuring Cohda V2X radios for RSU/BSM data exchange",
+        "Brought up HIL/VIL validation on dSPACE AUTERA and configured Cohda V2X radios for RSU/BSM data exchange",
         "EV Challenge (Cadillac LYRIQ): architected the autonomy stack integrating Lane Centering, CACC, and V2X, with MPC/PID longitudinal control, a Stanley lateral controller, and GNN sensor fusion, cutting lateral tracking error to under 30 cm in HIL",
         "EV Challenge Year 4 finals (13 universities): 4th overall, 1st in CAV Vehicle Technical Specifications, 2nd in MathWorks Model-Based Design, 2nd in the CAV presentation, 2nd in Automatic Intersection Navigation, 3rd in AIN energy consumption, 2nd in Ride & Drive",
         "Published three research papers at IEEE ITEC+EATS 2026 (robust AIN optimization, hybrid DRL-MPC eco-driving, RL vs. MPC lane centering) and presented the CAV program at ASME DRIVN 2026",
@@ -83,12 +83,11 @@ const Experience = () => {
         "Reinforcement Learning",
       ],
       logo: ecocarLogo,
-      isCurrent: true,
       progression: [
         {
           title: "CAV Lead",
-          period: "Sep 2025 - Present",
-          note: "Leading CAV system architecture, team coordination, and research, from the EV Challenge (Cadillac LYRIQ) into the Innovation Challenge (Chevrolet Blazer EV)",
+          period: "Sep 2025 - Dec 2026",
+          note: "Led CAV system architecture, team coordination, and research, from the EV Challenge (Cadillac LYRIQ) into the Innovation Challenge (Chevrolet Blazer EV)",
         },
         {
           title: "Voice Assistant Project Lead",
