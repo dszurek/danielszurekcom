@@ -12,6 +12,7 @@ import Contact from "./components/Contact";
 import Footer from "./components/Footer";
 import BodyLine from "./components/BodyLine";
 import AnimatedBackground from "./components/AnimatedBackground";
+import WinterSnow from "./components/seasonal/WinterSnow";
 import ReactGA from "react-ga4";
 import "./App.css";
 
@@ -23,6 +24,7 @@ function App() {
     <MotionConfig reducedMotion="user">
       <div className="app">
         <AnimatedBackground />
+        <WinterSnow />
         <Navbar />
         <main>
           <Hero />

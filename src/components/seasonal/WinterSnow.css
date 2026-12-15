@@ -1,0 +1,40 @@
+.winter-snow {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.winter-flake {
+  position: absolute;
+  top: -10px;
+  border-radius: 50%;
+  background: var(--color-beige-light, #efe7dd);
+  box-shadow: 0 0 6px rgba(239, 231, 221, 0.35);
+  animation-name: winter-fall;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+  will-change: transform;
+}
+
+@keyframes winter-fall {
+  from {
+    transform: translate3d(0, -10px, 0);
+  }
+  to {
+    transform: translate3d(var(--drift, 0px), 105vh, 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .winter-snow {
+    display: none;
+  }
+}
+
+@media print {
+  .winter-snow {
+    display: none;
+  }
+}
